@@ -1,7 +1,18 @@
 # Change Log
 
-## Next Release  ![AppVersion: v2.12.15](https://img.shields.io/static/v1?label=AppVersion&message=v2.12.15&color=success&logo=) ![Kubernetes: >= 1.23.0-0](https://img.shields.io/static/v1?label=Kubernetes&message=%3E%3D+1.23.0-0&color=informational&logo=kubernetes) ![Helm: v3](https://img.shields.io/static/v1?label=Helm&message=v3&color=informational&logo=helm)
+## 4.2.16  ![AppVersion: v2.12.16](https://img.shields.io/static/v1?label=AppVersion&message=v2.12.16&color=success&logo=) ![Kubernetes: >= 1.23.0-0](https://img.shields.io/static/v1?label=Kubernetes&message=%3E%3D+1.23.0-0&color=informational&logo=kubernetes) ![Helm: v3](https://img.shields.io/static/v1?label=Helm&message=v3&color=informational&logo=helm)
 
+**Release date:** 2026-12-21
+
+* chore(release): publish v4.2.16
+* chore(deps): update docker.io/traefik/traefikee docker tag to v2.12.16
+
+
+## 4.2.15  ![AppVersion: v2.12.15](https://img.shields.io/static/v1?label=AppVersion&message=v2.12.15&color=success&logo=) ![Kubernetes: >= 1.23.0-0](https://img.shields.io/static/v1?label=Kubernetes&message=%3E%3D+1.23.0-0&color=informational&logo=kubernetes) ![Helm: v3](https://img.shields.io/static/v1?label=Helm&message=v3&color=informational&logo=helm)
+
+**Release date:** 2026-12-16
+
+* chore(release): publish v4.2.15
 * chore(deps): update docker.io/traefik/traefikee docker tag to v2.12.15
 * Update CRDs to Traefik v2.11.66
 
