@@ -25,8 +25,7 @@ spec:
     matchLabels:
       app: traefikee
       release: {{ $.Values.cluster }}
-      component: proxies
-      instance: {{ $proxyName }}
+      component: {{ (eq (len $proxies) 1) | ternary "proxies" $proxyName }}
 {{- end }}
 
 {{- end }}
