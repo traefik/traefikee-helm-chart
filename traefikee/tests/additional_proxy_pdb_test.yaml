@@ -55,3 +55,28 @@ tests:
           value: 3
       - isNull:
           path: spec.maxUnavailable
+  - it: should match additional proxy deployment pod labels
+    set:
+      additionalProxies:
+        proxy-internal:
+          podDisruptionBudget:
+            minAvailable: 1
+    asserts:
+      - equal:
+          path: spec.selector.matchLabels
+          value:
+            app: traefikee
+            release: default
+            component: proxy-internal
+  - it: should match default proxy deployment pod labels when additionalProxies are configured
+    set:
+      proxy:
+        podDisruptionBudget:
+          minAvailable: 1
+    asserts:
+      - equal:
+          path: spec.selector.matchLabels
+          value:
+            app: traefikee
+            release: default
+            component: proxy
