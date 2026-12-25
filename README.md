@@ -50,13 +50,13 @@ Please check the [detailed installation page](https://doc.traefik.io/traefik-ent
 
 Before you upgrade, make sure to check the [changelog](./traefikee/Changelog.md) and the [release notes](https://doc.traefik.io/traefik-enterprise/kb/release-notes/).
 
-New major version indicates that there is an incompatible breaking change.
+A new major version indicates that there is an incompatible breaking change.
 
 ### 1. Upgrading CRDs (When it's needed)
 
 With Helm v3, CRDs created by this chart can not be updated, please consult the [Helm documentation about CRDs](https://helm.sh/docs/chart_best_practices/custom_resource_definitions) for more information.
 
-> Please read carefully release notes of this chart before upgrading CRDs!
+> Please carefully read the release notes of this chart before upgrading CRDs!
 
 ```shell
 kubectl apply --server-side --force-conflicts -k https://github.com/traefik/traefikee-helm-chart/traefikee/crds/
@@ -96,7 +96,7 @@ If Traefik Enterprise was installed in a specific namespace (for example `traefi
 helm uninstall traefikee --namespace traefikee
 ```
 
-For complete uninstall, secrets and pvc created by Traefik Enterprise should be also cleaned:
+For complete uninstall, secrets and pvc created by Traefik Enterprise should also be cleaned:
 ```shell
 k delete pvc data-$CLUSTERNAME-controller-0
 k delete pvc plugin-data-$CLUSTERNAME-controller-0
